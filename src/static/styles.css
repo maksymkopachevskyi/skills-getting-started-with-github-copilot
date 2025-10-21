@@ -142,3 +142,71 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+.participants {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed #eee;
+}
+
+.participants h5 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+.participants-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  display: block;
+}
+
+.participants-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  color: #333;
+  font-size: 14px;
+}
+
+.participants-list li .unregister-btn {
+  margin-left: auto;
+  background: transparent;
+  border: none;
+  color: #c62828;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 4px 6px;
+  border-radius: 4px;
+}
+
+.participants-list li .unregister-btn:hover {
+  background: rgba(198,40,40,0.08);
+}
+
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #1a237e;
+  color: #fff;
+  font-weight: 600;
+  font-size: 12px;
+  flex: 0 0 28px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.participant-email {
+  word-break: break-word;
+}
+
+.no-participants {
+  color: #666;
+  font-style: italic;
+  list-style-type: none;
+}
